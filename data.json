@@ -1,6 +1,6 @@
 {
-  "lastUpdate": "18/12/2026 09:38:18",
-  "totalRecords": 60,
+  "lastUpdate": "18/12/2026 15:47:28",
+  "totalRecords": 63,
   "records": [
     {
       "RecordKey": "TL-DEPARTED24H-MEBE041-2609S-2610N",
@@ -20,7 +20,27 @@
       "ETD": "",
       "OpenStack": "",
       "ClosingTime": "",
-      "ScrapeTimestamp": "2026-12-18 09:38:16"
+      "ScrapeTimestamp": "2026-12-18 15:47:27"
+    },
+    {
+      "RecordKey": "TL-DEPARTED24H-DEAS003-0826-0826",
+      "SourceWebsite": "Teluk Lamong",
+      "Terminal": "TPK Teluk Lamong",
+      "VesselStatus": "Departed 24H",
+      "VesselName": "DELI MAS",
+      "VesselCode": "DEAS003",
+      "VoyageIn": "0826",
+      "VoyageOut": "0826",
+      "Service": "MMM-KDI",
+      "TradeType": "DOMESTIC",
+      "ShippingLine": "PT. MENTARI MAS MULTIMODA",
+      "ATB": "17/12/2026 06:32",
+      "ATD": "18/12/2026 15:15",
+      "ETB": "",
+      "ETD": "",
+      "OpenStack": "",
+      "ClosingTime": "",
+      "ScrapeTimestamp": "2026-12-18 15:47:27"
     },
     {
       "RecordKey": "TL-DEPARTED24H-PEAN174-30-263126",
@@ -40,27 +60,7 @@
       "ETD": "",
       "OpenStack": "",
       "ClosingTime": "",
-      "ScrapeTimestamp": "2026-12-18 09:38:16"
-    },
-    {
-      "RecordKey": "TL-DEPARTED24H-ARGA009-26-262726",
-      "SourceWebsite": "Teluk Lamong",
-      "Terminal": "TPK Teluk Lamong",
-      "VesselStatus": "Departed 24H",
-      "VesselName": "ARMADA SEGARA",
-      "VesselCode": "ARGA009",
-      "VoyageIn": "26",
-      "VoyageOut": "26 / 27/26",
-      "Service": "SPI-BLW1",
-      "TradeType": "DOMESTIC",
-      "ShippingLine": "PT SALAM PACIFIC INDONESIA LINES",
-      "ATB": "16/12/2026 12:30",
-      "ATD": "17/12/2026 11:37",
-      "ETB": "",
-      "ETD": "",
-      "OpenStack": "",
-      "ClosingTime": "",
-      "ScrapeTimestamp": "2026-12-18 09:38:16"
+      "ScrapeTimestamp": "2026-12-18 15:47:27"
     },
     {
       "RecordKey": "TL-VESSELALONGSIDE-TAAN006-245-246",
@@ -77,10 +77,10 @@
       "ATB": "18/12/2026 00:39",
       "ATD": "",
       "ETB": "",
-      "ETD": "18/12/2026 16:00",
+      "ETD": "18/12/2026 20:00",
       "OpenStack": "",
       "ClosingTime": "",
-      "ScrapeTimestamp": "2026-12-18 09:38:16"
+      "ScrapeTimestamp": "2026-12-18 15:47:27"
     },
     {
       "RecordKey": "TL-VESSELALONGSIDE-X-SA008-2648S-2648N",
@@ -97,10 +97,10 @@
       "ATB": "17/12/2026 12:15",
       "ATD": "",
       "ETB": "",
-      "ETD": "18/12/2026 15:00",
+      "ETD": "18/12/2026 20:00",
       "OpenStack": "",
       "ClosingTime": "",
-      "ScrapeTimestamp": "2026-12-18 09:38:16"
+      "ScrapeTimestamp": "2026-12-18 15:47:27"
     },
     {
       "RecordKey": "TL-VESSELALONGSIDE-IFMA107-7326-7326",
@@ -117,30 +117,10 @@
       "ATB": "17/12/2026 12:14",
       "ATD": "",
       "ETB": "",
-      "ETD": "18/12/2026 13:00",
+      "ETD": "18/12/2026 19:00",
       "OpenStack": "",
       "ClosingTime": "",
-      "ScrapeTimestamp": "2026-12-18 09:38:16"
-    },
-    {
-      "RecordKey": "TL-VESSELALONGSIDE-DEAS003-0826-0826",
-      "SourceWebsite": "Teluk Lamong",
-      "Terminal": "TPK Teluk Lamong",
-      "VesselStatus": "Vessel Alongside",
-      "VesselName": "DELI MAS",
-      "VesselCode": "DEAS003",
-      "VoyageIn": "0826",
-      "VoyageOut": "0826",
-      "Service": "MMM-KDI",
-      "TradeType": "DOMESTIC",
-      "ShippingLine": "PT. MENTARI MAS MULTIMODA",
-      "ATB": "17/12/2026 06:32",
-      "ATD": "",
-      "ETB": "",
-      "ETD": "18/12/2026 10:00",
-      "OpenStack": "",
-      "ClosingTime": "",
-      "ScrapeTimestamp": "2026-12-18 09:38:16"
+      "ScrapeTimestamp": "2026-12-18 15:47:27"
     },
     {
       "RecordKey": "TL-VESSELALONGSIDE-XIBE042-291S-291N",
@@ -157,90 +137,10 @@
       "ATB": "17/12/2026 04:05",
       "ATD": "",
       "ETB": "",
-      "ETD": "18/12/2026 11:30",
+      "ETD": "18/12/2026 17:00",
       "OpenStack": "",
       "ClosingTime": "",
-      "ScrapeTimestamp": "2026-12-18 09:38:16"
-    },
-    {
-      "RecordKey": "TL-VESSELSCHEDULE-WAAN008-014S-014N",
-      "SourceWebsite": "Teluk Lamong",
-      "Terminal": "TPK Teluk Lamong",
-      "VesselStatus": "Vessel Schedule",
-      "VesselName": "WAN HANG HENG YUAN",
-      "VesselCode": "WAAN008",
-      "VoyageIn": "014S",
-      "VoyageOut": "014N",
-      "Service": "CSE",
-      "TradeType": "INTERNATIONAL",
-      "ShippingLine": "COSCO SHIPPING LINES",
-      "ATB": "",
-      "ATD": "",
-      "ETB": "18/12/2026 13:00",
-      "ETD": "19/12/2026 02:00",
-      "OpenStack": "12/12/2026 09:00",
-      "ClosingTime": "",
-      "ScrapeTimestamp": "2026-12-18 09:38:16"
-    },
-    {
-      "RecordKey": "TL-VESSELSCHEDULE-MUMA094-8526-8526",
-      "SourceWebsite": "Teluk Lamong",
-      "Terminal": "TPK Teluk Lamong",
-      "VesselStatus": "Vessel Schedule",
-      "VesselName": "MUARA MAS",
-      "VesselCode": "MUMA094",
-      "VoyageIn": "8526",
-      "VoyageOut": "8526",
-      "Service": "TEMAS-TRK",
-      "TradeType": "DOMESTIC",
-      "ShippingLine": "PT. TEMAS SHIPPING",
-      "ATB": "",
-      "ATD": "",
-      "ETB": "18/12/2026 13:00",
-      "ETD": "19/12/2026 14:00",
-      "OpenStack": "15/12/2026 09:00",
-      "ClosingTime": "",
-      "ScrapeTimestamp": "2026-12-18 09:38:16"
-    },
-    {
-      "RecordKey": "TL-VESSELSCHEDULE-MEKM015-CV006N-CV006N",
-      "SourceWebsite": "Teluk Lamong",
-      "Terminal": "TPK Teluk Lamong",
-      "VesselStatus": "Vessel Schedule",
-      "VesselName": "MERATUS KUMAI",
-      "VesselCode": "MEKM015",
-      "VoyageIn": "CV006 N",
-      "VoyageOut": "CV006 N",
-      "Service": "MPN-CIN",
-      "TradeType": "INTERNATIONAL",
-      "ShippingLine": "PT. MERATUS LINE",
-      "ATB": "",
-      "ATD": "",
-      "ETB": "18/12/2026 16:00",
-      "ETD": "19/12/2026 12:30",
-      "OpenStack": "13/12/2026 16:00",
-      "ClosingTime": "",
-      "ScrapeTimestamp": "2026-12-18 09:38:16"
-    },
-    {
-      "RecordKey": "TL-VESSELSCHEDULE-WA51021-E050-W051",
-      "SourceWebsite": "Teluk Lamong",
-      "Terminal": "TPK Teluk Lamong",
-      "VesselStatus": "Vessel Schedule",
-      "VesselName": "WAN HAI 351",
-      "VesselCode": "WA51021",
-      "VoyageIn": "E050",
-      "VoyageOut": "W051",
-      "Service": "SI8",
-      "TradeType": "INTERNATIONAL",
-      "ShippingLine": "WAN HAI LINES SINGAPORE PTE LTD",
-      "ATB": "",
-      "ATD": "",
-      "ETB": "18/12/2026 17:00",
-      "ETD": "19/12/2026 18:00",
-      "OpenStack": "14/12/2026 06:00",
-      "ClosingTime": "",
-      "ScrapeTimestamp": "2026-12-18 09:38:16"
+      "ScrapeTimestamp": "2026-12-18 15:47:27"
     },
     {
       "RecordKey": "TL-VESSELSCHEDULE-MEHA228-7026-7026",
@@ -256,51 +156,51 @@
       "ShippingLine": "PT. MENTARI MAS MULTIMODA",
       "ATB": "",
       "ATD": "",
-      "ETB": "18/12/2026 18:00",
+      "ETB": "18/12/2026 17:00",
       "ETD": "19/12/2026 13:00",
       "OpenStack": "15/12/2026 11:00",
       "ClosingTime": "",
-      "ScrapeTimestamp": "2026-12-18 09:38:16"
+      "ScrapeTimestamp": "2026-12-18 15:47:27"
     },
     {
-      "RecordKey": "TL-VESSELSCHEDULE-TABE203-264-265",
+      "RecordKey": "TL-VESSELSCHEDULE-WAAN008-014S-014N",
       "SourceWebsite": "Teluk Lamong",
       "Terminal": "TPK Teluk Lamong",
       "VesselStatus": "Vessel Schedule",
-      "VesselName": "TANTO BERSINAR",
-      "VesselCode": "TABE203",
-      "VoyageIn": "264",
-      "VoyageOut": "265",
-      "Service": "TAN-BLW",
-      "TradeType": "DOMESTIC",
-      "ShippingLine": "PT PBM TANTOKARYA UTAMA",
-      "ATB": "",
-      "ATD": "",
-      "ETB": "18/12/2026 23:00",
-      "ETD": "20/12/2026 23:00",
-      "OpenStack": "12/12/2026 22:00",
-      "ClosingTime": "",
-      "ScrapeTimestamp": "2026-12-18 09:38:16"
-    },
-    {
-      "RecordKey": "TL-VESSELSCHEDULE-SHVO015-2610S-2610N",
-      "SourceWebsite": "Teluk Lamong",
-      "Terminal": "TPK Teluk Lamong",
-      "VesselStatus": "Vessel Schedule",
-      "VesselName": "SHANGHAI VOYAGER",
-      "VesselCode": "SHVO015",
-      "VoyageIn": "2610S",
-      "VoyageOut": "2610N",
-      "Service": "PCI",
+      "VesselName": "WAN HANG HENG YUAN",
+      "VesselCode": "WAAN008",
+      "VoyageIn": "014S",
+      "VoyageOut": "014N",
+      "Service": "CSE",
       "TradeType": "INTERNATIONAL",
-      "ShippingLine": "SINOKOR MERCHANT MARINE CO LTD",
+      "ShippingLine": "COSCO SHIPPING LINES",
       "ATB": "",
       "ATD": "",
-      "ETB": "19/12/2026 10:00",
-      "ETD": "20/12/2026 13:30",
-      "OpenStack": "14/12/2026 10:00",
+      "ETB": "18/12/2026 19:00",
+      "ETD": "19/12/2026 07:00",
+      "OpenStack": "12/12/2026 09:00",
       "ClosingTime": "",
-      "ScrapeTimestamp": "2026-12-18 09:38:16"
+      "ScrapeTimestamp": "2026-12-18 15:47:27"
+    },
+    {
+      "RecordKey": "TL-VESSELSCHEDULE-WA51021-E050-W051",
+      "SourceWebsite": "Teluk Lamong",
+      "Terminal": "TPK Teluk Lamong",
+      "VesselStatus": "Vessel Schedule",
+      "VesselName": "WAN HAI 351",
+      "VesselCode": "WA51021",
+      "VoyageIn": "E050",
+      "VoyageOut": "W051",
+      "Service": "SI8",
+      "TradeType": "INTERNATIONAL",
+      "ShippingLine": "WAN HAI LINES SINGAPORE PTE LTD",
+      "ATB": "",
+      "ATD": "",
+      "ETB": "18/12/2026 22:00",
+      "ETD": "19/12/2026 23:00",
+      "OpenStack": "14/12/2026 06:00",
+      "ClosingTime": "",
+      "ScrapeTimestamp": "2026-12-18 15:47:27"
     },
     {
       "RecordKey": "TL-VESSELSCHEDULE-TADI065-453-454",
@@ -316,11 +216,71 @@
       "ShippingLine": "PT PBM TANTOKARYA UTAMA",
       "ATB": "",
       "ATD": "",
-      "ETB": "19/12/2026 14:00",
-      "ETD": "20/12/2026 09:00",
+      "ETB": "18/12/2026 22:00",
+      "ETD": "19/12/2026 20:00",
       "OpenStack": "13/12/2026 15:00",
       "ClosingTime": "",
-      "ScrapeTimestamp": "2026-12-18 09:38:16"
+      "ScrapeTimestamp": "2026-12-18 15:47:27"
+    },
+    {
+      "RecordKey": "TL-VESSELSCHEDULE-TABE203-264-265",
+      "SourceWebsite": "Teluk Lamong",
+      "Terminal": "TPK Teluk Lamong",
+      "VesselStatus": "Vessel Schedule",
+      "VesselName": "TANTO BERSINAR",
+      "VesselCode": "TABE203",
+      "VoyageIn": "264",
+      "VoyageOut": "265",
+      "Service": "TAN-BLW",
+      "TradeType": "DOMESTIC",
+      "ShippingLine": "PT PBM TANTOKARYA UTAMA",
+      "ATB": "",
+      "ATD": "",
+      "ETB": "19/12/2026 00:00",
+      "ETD": "21/12/2026 00:00",
+      "OpenStack": "12/12/2026 22:00",
+      "ClosingTime": "",
+      "ScrapeTimestamp": "2026-12-18 15:47:27"
+    },
+    {
+      "RecordKey": "TL-VESSELSCHEDULE-MEKM015-CV006N-CV006N",
+      "SourceWebsite": "Teluk Lamong",
+      "Terminal": "TPK Teluk Lamong",
+      "VesselStatus": "Vessel Schedule",
+      "VesselName": "MERATUS KUMAI",
+      "VesselCode": "MEKM015",
+      "VoyageIn": "CV006 N",
+      "VoyageOut": "CV006 N",
+      "Service": "MPN-CIN",
+      "TradeType": "INTERNATIONAL",
+      "ShippingLine": "PT. MERATUS LINE",
+      "ATB": "",
+      "ATD": "",
+      "ETB": "19/12/2026 09:00",
+      "ETD": "19/12/2026 22:00",
+      "OpenStack": "13/12/2026 16:00",
+      "ClosingTime": "",
+      "ScrapeTimestamp": "2026-12-18 15:47:27"
+    },
+    {
+      "RecordKey": "TL-VESSELSCHEDULE-MUMA094-8526-8526",
+      "SourceWebsite": "Teluk Lamong",
+      "Terminal": "TPK Teluk Lamong",
+      "VesselStatus": "Vessel Schedule",
+      "VesselName": "MUARA MAS",
+      "VesselCode": "MUMA094",
+      "VoyageIn": "8526",
+      "VoyageOut": "8526",
+      "Service": "TEMAS-TRK",
+      "TradeType": "DOMESTIC",
+      "ShippingLine": "PT. TEMAS SHIPPING",
+      "ATB": "",
+      "ATD": "",
+      "ETB": "19/12/2026 11:00",
+      "ETD": "20/12/2026 12:00",
+      "OpenStack": "15/12/2026 09:00",
+      "ClosingTime": "",
+      "ScrapeTimestamp": "2026-12-18 15:47:27"
     },
     {
       "RecordKey": "TL-VESSELSCHEDULE-HIJE026-21-262226",
@@ -336,11 +296,31 @@
       "ShippingLine": "PT SALAM PACIFIC INDONESIA LINES",
       "ATB": "",
       "ATD": "",
-      "ETB": "19/12/2026 16:00",
-      "ETD": "21/12/2026 04:00",
+      "ETB": "20/12/2026 00:00",
+      "ETD": "21/12/2026 16:00",
       "OpenStack": "14/12/2026 12:00",
       "ClosingTime": "",
-      "ScrapeTimestamp": "2026-12-18 09:38:16"
+      "ScrapeTimestamp": "2026-12-18 15:47:27"
+    },
+    {
+      "RecordKey": "TL-VESSELSCHEDULE-SHVO015-2610S-2610N",
+      "SourceWebsite": "Teluk Lamong",
+      "Terminal": "TPK Teluk Lamong",
+      "VesselStatus": "Vessel Schedule",
+      "VesselName": "SHANGHAI VOYAGER",
+      "VesselCode": "SHVO015",
+      "VoyageIn": "2610S",
+      "VoyageOut": "2610N",
+      "Service": "PCI",
+      "TradeType": "INTERNATIONAL",
+      "ShippingLine": "SINOKOR MERCHANT MARINE CO LTD",
+      "ATB": "",
+      "ATD": "",
+      "ETB": "20/12/2026 00:00",
+      "ETD": "20/12/2026 19:00",
+      "OpenStack": "14/12/2026 10:00",
+      "ClosingTime": "",
+      "ScrapeTimestamp": "2026-12-18 15:47:27"
     },
     {
       "RecordKey": "TL-VESSELSCHEDULE-ASRO011-352S-352N",
@@ -356,11 +336,11 @@
       "ShippingLine": "GOLD STAR LINE LTD",
       "ATB": "",
       "ATD": "",
-      "ETB": "19/12/2026 16:00",
-      "ETD": "20/12/2026 12:30",
+      "ETB": "20/12/2026 01:00",
+      "ETD": "20/12/2026 22:00",
       "OpenStack": "14/12/2026 16:00",
       "ClosingTime": "",
-      "ScrapeTimestamp": "2026-12-18 09:38:16"
+      "ScrapeTimestamp": "2026-12-18 15:47:27"
     },
     {
       "RecordKey": "TL-VESSELSCHEDULE-LIBA093-10426-10426",
@@ -376,31 +356,11 @@
       "ShippingLine": "PT. TEMAS SHIPPING",
       "ATB": "",
       "ATD": "",
-      "ETB": "20/12/2026 01:00",
-      "ETD": "20/12/2026 15:00",
+      "ETB": "20/12/2026 11:03",
+      "ETD": "21/12/2026 01:03",
       "OpenStack": "15/12/2026 20:00",
       "ClosingTime": "",
-      "ScrapeTimestamp": "2026-12-18 09:38:16"
-    },
-    {
-      "RecordKey": "TL-VESSELSCHEDULE-LIBE133-BKL0133S-BKL0133N",
-      "SourceWebsite": "Teluk Lamong",
-      "Terminal": "TPK Teluk Lamong",
-      "VesselStatus": "Vessel Schedule",
-      "VesselName": "LINTAS BENGKULU",
-      "VesselCode": "LIBE133",
-      "VoyageIn": "BKL 0133S",
-      "VoyageOut": "BKL 0133N",
-      "Service": "PUL-PKU",
-      "TradeType": "DOMESTIC",
-      "ShippingLine": "PT. PULAU LAUT LINE",
-      "ATB": "",
-      "ATD": "",
-      "ETB": "20/12/2026 14:00",
-      "ETD": "21/12/2026 10:00",
-      "OpenStack": "15/12/2026 20:00",
-      "ClosingTime": "",
-      "ScrapeTimestamp": "2026-12-18 09:38:16"
+      "ScrapeTimestamp": "2026-12-18 15:47:27"
     },
     {
       "RecordKey": "TL-VESSELSCHEDULE-ITNY012-S107-N107",
@@ -420,7 +380,7 @@
       "ETD": "21/12/2026 15:30",
       "OpenStack": "15/12/2026 15:00",
       "ClosingTime": "",
-      "ScrapeTimestamp": "2026-12-18 09:38:16"
+      "ScrapeTimestamp": "2026-12-18 15:47:27"
     },
     {
       "RecordKey": "TL-VESSELSCHEDULE-DERA100-22-262326",
@@ -436,11 +396,31 @@
       "ShippingLine": "PT SALAM PACIFIC INDONESIA LINES",
       "ATB": "",
       "ATD": "",
-      "ETB": "21/12/2026 01:00",
-      "ETD": "21/12/2026 23:00",
+      "ETB": "20/12/2026 23:00",
+      "ETD": "21/12/2026 22:00",
       "OpenStack": "16/12/2026 16:00",
       "ClosingTime": "",
-      "ScrapeTimestamp": "2026-12-18 09:38:16"
+      "ScrapeTimestamp": "2026-12-18 15:47:27"
+    },
+    {
+      "RecordKey": "TL-VESSELSCHEDULE-MECA063-AB102W-AB103E",
+      "SourceWebsite": "Teluk Lamong",
+      "Terminal": "TPK Teluk Lamong",
+      "VesselStatus": "Vessel Schedule",
+      "VesselName": "MERATUS CILACAP",
+      "VesselCode": "MECA063",
+      "VoyageIn": "AB102 W",
+      "VoyageOut": "AB103 E",
+      "Service": "MPN-BEN",
+      "TradeType": "DOMESTIC",
+      "ShippingLine": "PT. MERATUS LINE",
+      "ATB": "",
+      "ATD": "",
+      "ETB": "21/12/2026 02:00",
+      "ETD": "22/12/2026 07:00",
+      "OpenStack": "16/12/2026 08:00",
+      "ClosingTime": "",
+      "ScrapeTimestamp": "2026-12-18 15:47:27"
     },
     {
       "RecordKey": "TL-VESSELSCHEDULE-KMZU031-2611S-2611N",
@@ -460,27 +440,7 @@
       "ETD": "22/12/2026 03:30",
       "OpenStack": "16/12/2026 04:00",
       "ClosingTime": "",
-      "ScrapeTimestamp": "2026-12-18 09:38:16"
-    },
-    {
-      "RecordKey": "TL-VESSELSCHEDULE-MEAT181-8426-8426",
-      "SourceWebsite": "Teluk Lamong",
-      "Terminal": "TPK Teluk Lamong",
-      "VesselStatus": "Vessel Schedule",
-      "VesselName": "SEMANGAT MAS",
-      "VesselCode": "MEAT181",
-      "VoyageIn": "8426",
-      "VoyageOut": "8426",
-      "Service": "MMM-SLW",
-      "TradeType": "DOMESTIC",
-      "ShippingLine": "PT. MENTARI MAS MULTIMODA",
-      "ATB": "",
-      "ATD": "",
-      "ETB": "21/12/2026 06:00",
-      "ETD": "22/12/2026 04:00",
-      "OpenStack": "16/12/2026 00:00",
-      "ClosingTime": "",
-      "ScrapeTimestamp": "2026-12-18 09:38:16"
+      "ScrapeTimestamp": "2026-12-18 15:47:27"
     },
     {
       "RecordKey": "TL-VESSELSCHEDULE-MEKI007-CV004N-CV004N",
@@ -500,27 +460,27 @@
       "ETD": "21/12/2026 21:30",
       "OpenStack": "16/12/2026 08:00",
       "ClosingTime": "",
-      "ScrapeTimestamp": "2026-12-18 09:38:16"
+      "ScrapeTimestamp": "2026-12-18 15:47:27"
     },
     {
-      "RecordKey": "TL-VESSELSCHEDULE-MECA063-AB102W-AB103E",
+      "RecordKey": "TL-VESSELSCHEDULE-LIBE133-BKL0133S-BKL0133N",
       "SourceWebsite": "Teluk Lamong",
       "Terminal": "TPK Teluk Lamong",
       "VesselStatus": "Vessel Schedule",
-      "VesselName": "MERATUS CILACAP",
-      "VesselCode": "MECA063",
-      "VoyageIn": "AB102 W",
-      "VoyageOut": "AB103 E",
-      "Service": "MPN-BEN",
+      "VesselName": "LINTAS BENGKULU",
+      "VesselCode": "LIBE133",
+      "VoyageIn": "BKL 0133S",
+      "VoyageOut": "BKL 0133N",
+      "Service": "PUL-PKU",
       "TradeType": "DOMESTIC",
-      "ShippingLine": "PT. MERATUS LINE",
+      "ShippingLine": "PT. PULAU LAUT LINE",
       "ATB": "",
       "ATD": "",
-      "ETB": "21/12/2026 09:00",
-      "ETD": "22/12/2026 16:00",
-      "OpenStack": "16/12/2026 08:00",
+      "ETB": "21/12/2026 18:00",
+      "ETD": "22/12/2026 14:00",
+      "OpenStack": "15/12/2026 20:00",
       "ClosingTime": "",
-      "ScrapeTimestamp": "2026-12-18 09:38:16"
+      "ScrapeTimestamp": "2026-12-18 15:47:27"
     },
     {
       "RecordKey": "TL-VESSELSCHEDULE-SEGO178-4526-4526",
@@ -540,7 +500,27 @@
       "ETD": "22/12/2026 14:00",
       "OpenStack": "17/12/2026 15:00",
       "ClosingTime": "",
-      "ScrapeTimestamp": "2026-12-18 09:38:16"
+      "ScrapeTimestamp": "2026-12-18 15:47:27"
+    },
+    {
+      "RecordKey": "TL-VESSELSCHEDULE-MEAT181-8426-8426",
+      "SourceWebsite": "Teluk Lamong",
+      "Terminal": "TPK Teluk Lamong",
+      "VesselStatus": "Vessel Schedule",
+      "VesselName": "SEMANGAT MAS",
+      "VesselCode": "MEAT181",
+      "VoyageIn": "8426",
+      "VoyageOut": "8426",
+      "Service": "MMM-SLW",
+      "TradeType": "DOMESTIC",
+      "ShippingLine": "PT. MENTARI MAS MULTIMODA",
+      "ATB": "",
+      "ATD": "",
+      "ETB": "22/12/2026 05:00",
+      "ETD": "23/12/2026 03:00",
+      "OpenStack": "16/12/2026 00:00",
+      "ClosingTime": "",
+      "ScrapeTimestamp": "2026-12-18 15:47:27"
     },
     {
       "RecordKey": "TL-VESSELSCHEDULE-MENU188-9826-9826",
@@ -556,31 +536,51 @@
       "ShippingLine": "PT. MENTARI MAS MULTIMODA",
       "ATB": "",
       "ATD": "",
-      "ETB": "22/12/2026 06:00",
-      "ETD": "23/12/2026 04:00",
+      "ETB": "22/12/2026 09:00",
+      "ETD": "23/12/2026 07:00",
       "OpenStack": "17/12/2026 15:00",
       "ClosingTime": "",
-      "ScrapeTimestamp": "2026-12-18 09:38:16"
+      "ScrapeTimestamp": "2026-12-18 15:47:27"
     },
     {
-      "RecordKey": "TL-VESSELSCHEDULE-PEIT155-36-263726",
+      "RecordKey": "TL-VESSELSCHEDULE-PEJA152-27-262826",
       "SourceWebsite": "Teluk Lamong",
       "Terminal": "TPK Teluk Lamong",
       "VesselStatus": "Vessel Schedule",
-      "VesselName": "PEKAN SAMPIT",
-      "VesselCode": "PEIT155",
-      "VoyageIn": "36",
-      "VoyageOut": "26 / 37/26",
-      "Service": "SPI-SMQ",
+      "VesselName": "PEKAN FAJAR",
+      "VesselCode": "PEJA152",
+      "VoyageIn": "27",
+      "VoyageOut": "26 / 28/26",
+      "Service": "SPI-BRU",
       "TradeType": "DOMESTIC",
       "ShippingLine": "PT SALAM PACIFIC INDONESIA LINES",
       "ATB": "",
       "ATD": "",
-      "ETB": "22/12/2026 16:00",
-      "ETD": "23/12/2026 16:00",
-      "OpenStack": "18/12/2026 00:00",
+      "ETB": "22/12/2026 11:00",
+      "ETD": "23/12/2026 11:00",
+      "OpenStack": "17/12/2026 04:00",
       "ClosingTime": "",
-      "ScrapeTimestamp": "2026-12-18 09:38:16"
+      "ScrapeTimestamp": "2026-12-18 15:47:27"
+    },
+    {
+      "RecordKey": "TL-VESSELSCHEDULE-LINA003-2612-2612",
+      "SourceWebsite": "Teluk Lamong",
+      "Terminal": "TPK Teluk Lamong",
+      "VesselStatus": "Vessel Schedule",
+      "VesselName": "LIANA LXXIX",
+      "VesselCode": "LINA003",
+      "VoyageIn": "2612",
+      "VoyageOut": "2612",
+      "Service": "CMB",
+      "TradeType": "DOMESTIC",
+      "ShippingLine": "CAHAYA MITRA BENUA",
+      "ATB": "",
+      "ATD": "",
+      "ETB": "22/12/2026 15:00",
+      "ETD": "23/12/2026 10:30",
+      "OpenStack": "17/12/2026 15:00",
+      "ClosingTime": "",
+      "ScrapeTimestamp": "2026-12-18 15:47:27"
     },
     {
       "RecordKey": "TL-VESSELSCHEDULE-HALY012-018N-019W",
@@ -600,7 +600,7 @@
       "ETD": "23/12/2026 16:30",
       "OpenStack": "17/12/2026 16:00",
       "ClosingTime": "",
-      "ScrapeTimestamp": "2026-12-18 09:38:16"
+      "ScrapeTimestamp": "2026-12-18 15:47:27"
     },
     {
       "RecordKey": "TL-VESSELSCHEDULE-ORPA005-26-262726",
@@ -620,7 +620,107 @@
       "ETD": "23/12/2026 23:00",
       "OpenStack": "18/12/2026 00:00",
       "ClosingTime": "",
-      "ScrapeTimestamp": "2026-12-18 09:38:16"
+      "ScrapeTimestamp": "2026-12-18 15:47:27"
+    },
+    {
+      "RecordKey": "TL-VESSELSCHEDULE-MELA185-7726-7726",
+      "SourceWebsite": "Teluk Lamong",
+      "Terminal": "TPK Teluk Lamong",
+      "VesselStatus": "Vessel Schedule",
+      "VesselName": "SELARAS MAS",
+      "VesselCode": "MELA185",
+      "VoyageIn": "7726",
+      "VoyageOut": "7726",
+      "Service": "MMM-LEM",
+      "TradeType": "DOMESTIC",
+      "ShippingLine": "PT. MENTARI MAS MULTIMODA",
+      "ATB": "",
+      "ATD": "",
+      "ETB": "23/12/2026 02:00",
+      "ETD": "23/12/2026 21:00",
+      "OpenStack": "19/12/2026 08:00",
+      "ClosingTime": "",
+      "ScrapeTimestamp": "2026-12-18 15:47:27"
+    },
+    {
+      "RecordKey": "TL-VESSELSCHEDULE-SIBE181-6226-6226",
+      "SourceWebsite": "Teluk Lamong",
+      "Terminal": "TPK Teluk Lamong",
+      "VesselStatus": "Vessel Schedule",
+      "VesselName": "SELAT MAS",
+      "VesselCode": "SIBE181",
+      "VoyageIn": "6226",
+      "VoyageOut": "6226",
+      "Service": "TEMAS-BLW",
+      "TradeType": "DOMESTIC",
+      "ShippingLine": "PT. TEMAS SHIPPING",
+      "ATB": "",
+      "ATD": "",
+      "ETB": "23/12/2026 11:00",
+      "ETD": "24/12/2026 16:00",
+      "OpenStack": "18/12/2026 20:00",
+      "ClosingTime": "",
+      "ScrapeTimestamp": "2026-12-18 15:47:27"
+    },
+    {
+      "RecordKey": "TL-VESSELSCHEDULE-PEIT155-36-263726",
+      "SourceWebsite": "Teluk Lamong",
+      "Terminal": "TPK Teluk Lamong",
+      "VesselStatus": "Vessel Schedule",
+      "VesselName": "PEKAN SAMPIT",
+      "VesselCode": "PEIT155",
+      "VoyageIn": "36",
+      "VoyageOut": "26 / 37/26",
+      "Service": "SPI-SMQ",
+      "TradeType": "DOMESTIC",
+      "ShippingLine": "PT SALAM PACIFIC INDONESIA LINES",
+      "ATB": "",
+      "ATD": "",
+      "ETB": "23/12/2026 13:00",
+      "ETD": "24/12/2026 13:00",
+      "OpenStack": "18/12/2026 00:00",
+      "ClosingTime": "",
+      "ScrapeTimestamp": "2026-12-18 15:47:27"
+    },
+    {
+      "RecordKey": "TL-VESSELSCHEDULE-WA52009-S049-N050",
+      "SourceWebsite": "Teluk Lamong",
+      "Terminal": "TPK Teluk Lamong",
+      "VesselStatus": "Vessel Schedule",
+      "VesselName": "WAN HAI 352",
+      "VesselCode": "WA52009",
+      "VoyageIn": "S049",
+      "VoyageOut": "N050",
+      "Service": "TPI",
+      "TradeType": "INTERNATIONAL",
+      "ShippingLine": "WAN HAI LINES SINGAPORE PTE LTD",
+      "ATB": "",
+      "ATD": "",
+      "ETB": "23/12/2026 14:00",
+      "ETD": "24/12/2026 17:30",
+      "OpenStack": "18/12/2026 14:00",
+      "ClosingTime": "",
+      "ScrapeTimestamp": "2026-12-18 15:47:27"
+    },
+    {
+      "RecordKey": "TL-VESSELSCHEDULE-MEUS075-78-78",
+      "SourceWebsite": "Teluk Lamong",
+      "Terminal": "TPK Teluk Lamong",
+      "VesselStatus": "Vessel Schedule",
+      "VesselName": "MERATUS WAINGAPU",
+      "VesselCode": "MEUS075",
+      "VoyageIn": "78",
+      "VoyageOut": "78",
+      "Service": "FMI-AMA",
+      "TradeType": "DOMESTIC",
+      "ShippingLine": "FREEPORT INDONESIA PT.",
+      "ATB": "",
+      "ATD": "",
+      "ETB": "23/12/2026 23:00",
+      "ETD": "25/12/2026 12:00",
+      "OpenStack": "18/12/2026 08:00",
+      "ClosingTime": "",
+      "ScrapeTimestamp": "2026-12-18 15:47:27"
     },
     {
       "RecordKey": "TPS-VESSELALONGSIDE-KOTAJOHAN-0082E-0082W",
@@ -637,10 +737,10 @@
       "ATB": "18/12/2026 08:10",
       "ATD": "",
       "ETB": "",
-      "ETD": "20/12/2026 01:30",
+      "ETD": "20/12/2026 02:00",
       "OpenStack": "",
       "ClosingTime": "",
-      "ScrapeTimestamp": "2026-12-18 09:38:18"
+      "ScrapeTimestamp": "2026-12-18 15:47:28"
     },
     {
       "RecordKey": "TPS-VESSELALONGSIDE-ESTREASURE-650S-650S",
@@ -657,10 +757,10 @@
       "ATB": "18/12/2026 09:00",
       "ATD": "",
       "ETB": "",
-      "ETD": "19/12/2026 03:30",
+      "ETD": "19/12/2026 06:00",
       "OpenStack": "",
       "ClosingTime": "",
-      "ScrapeTimestamp": "2026-12-18 09:38:18"
+      "ScrapeTimestamp": "2026-12-18 15:47:28"
     },
     {
       "RecordKey": "TPS-VESSELALONGSIDE-APLJEDDAH-CS20Y0S-CS20Z0N",
@@ -677,10 +777,10 @@
       "ATB": "17/12/2026 17:00",
       "ATD": "",
       "ETB": "",
-      "ETD": "18/12/2026 15:00",
+      "ETD": "18/12/2026 20:00",
       "OpenStack": "",
       "ClosingTime": "",
-      "ScrapeTimestamp": "2026-12-18 09:38:18"
+      "ScrapeTimestamp": "2026-12-18 15:47:28"
     },
     {
       "RecordKey": "TPS-VESSELALONGSIDE-EVERBIRTH-1221-112A-1221-112A",
@@ -697,10 +797,10 @@
       "ATB": "17/12/2026 17:53",
       "ATD": "",
       "ETB": "",
-      "ETD": "18/12/2026 19:30",
+      "ETD": "18/12/2026 22:00",
       "OpenStack": "",
       "ClosingTime": "",
-      "ScrapeTimestamp": "2026-12-18 09:38:18"
+      "ScrapeTimestamp": "2026-12-18 15:47:28"
     },
     {
       "RecordKey": "TPS-VESSELSCHEDULE-MSCAMEERAIII-HF648A-HF650R",
@@ -720,7 +820,7 @@
       "ETD": "19/12/2026 16:00",
       "OpenStack": "13/12/2026 00:00",
       "ClosingTime": "17/12/2026 18:00",
-      "ScrapeTimestamp": "2026-12-18 09:38:18"
+      "ScrapeTimestamp": "2026-12-18 15:47:28"
     },
     {
       "RecordKey": "TPS-VESSELSCHEDULE-SINARSUNDA-253S-253N",
@@ -740,7 +840,7 @@
       "ETD": "20/12/2026 12:30",
       "OpenStack": "13/12/2026 18:00",
       "ClosingTime": "18/12/2026 12:00",
-      "ScrapeTimestamp": "2026-12-18 09:38:18"
+      "ScrapeTimestamp": "2026-12-18 15:47:28"
     },
     {
       "RecordKey": "TPS-VESSELSCHEDULE-HUAYUANFUJIAN-CS2100S-CS2110N",
@@ -760,7 +860,7 @@
       "ETD": "20/12/2026 04:30",
       "OpenStack": "14/12/2026 01:00",
       "ClosingTime": "18/12/2026 19:00",
-      "ScrapeTimestamp": "2026-12-18 09:38:18"
+      "ScrapeTimestamp": "2026-12-18 15:47:28"
     },
     {
       "RecordKey": "TPS-VESSELSCHEDULE-CHANTISABHUM-001S-001N",
@@ -780,7 +880,7 @@
       "ETD": "20/12/2026 17:30",
       "OpenStack": "14/12/2026 01:00",
       "ClosingTime": "18/12/2026 19:00",
-      "ScrapeTimestamp": "2026-12-18 09:38:18"
+      "ScrapeTimestamp": "2026-12-18 15:47:28"
     },
     {
       "RecordKey": "TPS-VESSELSCHEDULE-MSCZAINAIII-HV651R-HV651R",
@@ -800,7 +900,7 @@
       "ETD": "20/12/2026 08:30",
       "OpenStack": "14/12/2026 02:00",
       "ClosingTime": "18/12/2026 20:00",
-      "ScrapeTimestamp": "2026-12-18 09:38:18"
+      "ScrapeTimestamp": "2026-12-18 15:47:28"
     },
     {
       "RecordKey": "TPS-VESSELSCHEDULE-SMOOTHSAILING-093S-093N",
@@ -820,7 +920,7 @@
       "ETD": "19/12/2026 21:30",
       "OpenStack": "14/12/2026 07:00",
       "ClosingTime": "19/12/2026 01:00",
-      "ScrapeTimestamp": "2026-12-18 09:38:18"
+      "ScrapeTimestamp": "2026-12-18 15:47:28"
     },
     {
       "RecordKey": "TPS-VESSELSCHEDULE-KMTCSHANGHAI-2610S-2610N",
@@ -840,7 +940,7 @@
       "ETD": "20/12/2026 03:00",
       "OpenStack": "14/12/2026 13:30",
       "ClosingTime": "19/12/2026 07:30",
-      "ScrapeTimestamp": "2026-12-18 09:38:18"
+      "ScrapeTimestamp": "2026-12-18 15:47:28"
     },
     {
       "RecordKey": "TPS-VESSELSCHEDULE-ZHONGGUJINAN-CHN0U0S-CHN0V0N",
@@ -860,7 +960,7 @@
       "ETD": "21/12/2026 03:30",
       "OpenStack": "14/12/2026 16:00",
       "ClosingTime": "19/12/2026 10:00",
-      "ScrapeTimestamp": "2026-12-18 09:38:18"
+      "ScrapeTimestamp": "2026-12-18 15:47:28"
     },
     {
       "RecordKey": "TPS-VESSELSCHEDULE-CAPTAINTHANASISI-HV648A-HV648A",
@@ -880,7 +980,7 @@
       "ETD": "20/12/2026 23:30",
       "OpenStack": "16/12/2026 16:00",
       "ClosingTime": "19/12/2026 10:00",
-      "ScrapeTimestamp": "2026-12-18 09:38:18"
+      "ScrapeTimestamp": "2026-12-18 15:47:28"
     },
     {
       "RecordKey": "TPS-VESSELSCHEDULE-MARSAPRIDE-649S-651N",
@@ -900,7 +1000,7 @@
       "ETD": "21/12/2026 07:30",
       "OpenStack": "14/12/2026 23:00",
       "ClosingTime": "19/12/2026 17:00",
-      "ScrapeTimestamp": "2026-12-18 09:38:18"
+      "ScrapeTimestamp": "2026-12-18 15:47:28"
     },
     {
       "RecordKey": "TPS-VESSELSCHEDULE-ANLKOKODA-2226S-2226S",
@@ -920,7 +1020,7 @@
       "ETD": "20/12/2026 09:30",
       "OpenStack": "15/12/2026 02:00",
       "ClosingTime": "19/12/2026 20:00",
-      "ScrapeTimestamp": "2026-12-18 09:38:18"
+      "ScrapeTimestamp": "2026-12-18 15:47:28"
     },
     {
       "RecordKey": "TPS-VESSELSCHEDULE-MSCCOLETTEIII-XF651R-XF651R",
@@ -940,7 +1040,7 @@
       "ETD": "21/12/2026 22:30",
       "OpenStack": "15/12/2026 16:00",
       "ClosingTime": "20/12/2026 10:00",
-      "ScrapeTimestamp": "2026-12-18 09:38:18"
+      "ScrapeTimestamp": "2026-12-18 15:47:28"
     },
     {
       "RecordKey": "TPS-VESSELSCHEDULE-INFERRO-050E-050W",
@@ -960,7 +1060,7 @@
       "ETD": "21/12/2026 19:30",
       "OpenStack": "16/12/2026 00:00",
       "ClosingTime": "20/12/2026 18:00",
-      "ScrapeTimestamp": "2026-12-18 09:38:18"
+      "ScrapeTimestamp": "2026-12-18 15:47:28"
     },
     {
       "RecordKey": "TPS-VESSELSCHEDULE-ESTREASURE-651N-651N",
@@ -980,7 +1080,7 @@
       "ETD": "22/12/2026 08:31",
       "OpenStack": "16/12/2026 00:00",
       "ClosingTime": "20/12/2026 18:00",
-      "ScrapeTimestamp": "2026-12-18 09:38:18"
+      "ScrapeTimestamp": "2026-12-18 15:47:28"
     },
     {
       "RecordKey": "TPS-VESSELSCHEDULE-EVEROBEY-0504-060S-0504-060N",
@@ -1000,7 +1100,7 @@
       "ETD": "21/12/2026 22:30",
       "OpenStack": "16/12/2026 08:00",
       "ClosingTime": "21/12/2026 02:00",
-      "ScrapeTimestamp": "2026-12-18 09:38:18"
+      "ScrapeTimestamp": "2026-12-18 15:47:28"
     },
     {
       "RecordKey": "TPS-VESSELSCHEDULE-WANHAI327-S072-N072",
@@ -1020,7 +1120,7 @@
       "ETD": "22/12/2026 11:30",
       "OpenStack": "16/12/2026 10:00",
       "ClosingTime": "21/12/2026 04:00",
-      "ScrapeTimestamp": "2026-12-18 09:38:18"
+      "ScrapeTimestamp": "2026-12-18 15:47:28"
     },
     {
       "RecordKey": "TPS-VESSELSCHEDULE-SONGASUCCESS-0059S-0059N",
@@ -1040,7 +1140,7 @@
       "ETD": "22/12/2026 10:30",
       "OpenStack": "16/12/2026 14:00",
       "ClosingTime": "21/12/2026 08:00",
-      "ScrapeTimestamp": "2026-12-18 09:38:18"
+      "ScrapeTimestamp": "2026-12-18 15:47:28"
     },
     {
       "RecordKey": "TPS-VESSELSCHEDULE-KOTAHIDAYAH-2701S-2701S",
@@ -1060,7 +1160,7 @@
       "ETD": "23/12/2026 12:30",
       "OpenStack": "17/12/2026 05:00",
       "ClosingTime": "21/12/2026 23:00",
-      "ScrapeTimestamp": "2026-12-18 09:38:18"
+      "ScrapeTimestamp": "2026-12-18 15:47:28"
     },
     {
       "RecordKey": "TPS-VESSELSCHEDULE-EVERBUILD-1218-090B-1218-090B",
@@ -1080,7 +1180,7 @@
       "ETD": "23/12/2026 15:30",
       "OpenStack": "17/12/2026 08:00",
       "ClosingTime": "22/12/2026 02:00",
-      "ScrapeTimestamp": "2026-12-18 09:38:18"
+      "ScrapeTimestamp": "2026-12-18 15:47:28"
     },
     {
       "RecordKey": "TPS-VESSELSCHEDULE-CAPTAINTHANASISI-HV652R-HV652R",
@@ -1100,7 +1200,7 @@
       "ETD": "24/12/2026 09:30",
       "OpenStack": "18/12/2026 02:00",
       "ClosingTime": "22/12/2026 20:00",
-      "ScrapeTimestamp": "2026-12-18 09:38:18"
+      "ScrapeTimestamp": "2026-12-18 15:47:28"
     },
     {
       "RecordKey": "TPS-VESSELSCHEDULE-SINARSULAWESI-107S-107N",
@@ -1120,7 +1220,7 @@
       "ETD": "25/12/2026 05:30",
       "OpenStack": "18/12/2026 10:00",
       "ClosingTime": "23/12/2026 04:00",
-      "ScrapeTimestamp": "2026-12-18 09:38:18"
+      "ScrapeTimestamp": "2026-12-18 15:47:28"
     },
     {
       "RecordKey": "TPS-DEPARTED-WEBACCESSTPSWELCOMETOWEBACCESSWITHGREATSERVICESUSERNAMEPASSWORDFORGOTPASSWORDSIGNINSIGNUPENTERYOURDETAILSTOCREATEYOURACCOUNTFORGOTPASSWORDENTERYOURUSERNAMETORESETYOURPASSWORDSENDLINKCANCELREGISTRATIONCHARGESIMULATIONINSPECTIONSMONITORINGFAQCONTACTUSPROCESSFLOWWEBACCESSHONGTAI656-181220260640",
@@ -1140,7 +1240,7 @@
       "ETD": "",
       "OpenStack": "",
       "ClosingTime": "",
-      "ScrapeTimestamp": "2026-12-18 09:38:18"
+      "ScrapeTimestamp": "2026-12-18 15:47:28"
     },
     {
       "RecordKey": "TPS-DEPARTED-HESHUN-181220260419",
@@ -1160,47 +1260,7 @@
       "ETD": "",
       "OpenStack": "",
       "ClosingTime": "",
-      "ScrapeTimestamp": "2026-12-18 09:38:18"
-    },
-    {
-      "RecordKey": "TPS-DEPARTED-XINYANTIAN-171220261502",
-      "SourceWebsite": "TPS Surabaya",
-      "Terminal": "Terminal Petikemas Surabaya",
-      "VesselStatus": "Departed 24H",
-      "VesselName": "XIN YAN TIAN",
-      "VesselCode": "",
-      "VoyageIn": "",
-      "VoyageOut": "",
-      "Service": "",
-      "TradeType": "INTERNATIONAL",
-      "ShippingLine": "",
-      "ATB": "16/12/2026 13:46",
-      "ATD": "17/12/2026 15:02",
-      "ETB": "",
-      "ETD": "",
-      "OpenStack": "",
-      "ClosingTime": "",
-      "ScrapeTimestamp": "2026-12-18 09:38:18"
-    },
-    {
-      "RecordKey": "TPS-DEPARTED-SINARSULAWESI-171220261230",
-      "SourceWebsite": "TPS Surabaya",
-      "Terminal": "Terminal Petikemas Surabaya",
-      "VesselStatus": "Departed 24H",
-      "VesselName": "SINAR SULAWESI",
-      "VesselCode": "",
-      "VoyageIn": "",
-      "VoyageOut": "",
-      "Service": "",
-      "TradeType": "INTERNATIONAL",
-      "ShippingLine": "",
-      "ATB": "15/12/2026 15:20",
-      "ATD": "17/12/2026 12:30",
-      "ETB": "",
-      "ETD": "",
-      "OpenStack": "",
-      "ClosingTime": "",
-      "ScrapeTimestamp": "2026-12-18 09:38:18"
+      "ScrapeTimestamp": "2026-12-18 15:47:28"
     }
   ]
 }
