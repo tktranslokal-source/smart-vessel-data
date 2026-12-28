@@ -1,6 +1,6 @@
 {
-  "lastUpdate": "28/12/2026 16:45:10",
-  "totalRecords": 57,
+  "lastUpdate": "28/12/2026 19:16:08",
+  "totalRecords": 58,
   "records": [
     {
       "RecordKey": "TL-DEPARTED24H-LINA003-2612-2612",
@@ -20,7 +20,7 @@
       "ETD": "",
       "OpenStack": "",
       "ClosingTime": "",
-      "ScrapeTimestamp": "2026-12-28 16:45:08"
+      "ScrapeTimestamp": "2026-12-28 19:16:07"
     },
     {
       "RecordKey": "TL-DEPARTED24H-DEAS005-1026NEW-1026NEW",
@@ -40,7 +40,7 @@
       "ETD": "",
       "OpenStack": "",
       "ClosingTime": "",
-      "ScrapeTimestamp": "2026-12-28 16:45:08"
+      "ScrapeTimestamp": "2026-12-28 19:16:07"
     },
     {
       "RecordKey": "TL-DEPARTED24H-MEPR136-7526-7526",
@@ -60,7 +60,7 @@
       "ETD": "",
       "OpenStack": "",
       "ClosingTime": "",
-      "ScrapeTimestamp": "2026-12-28 16:45:08"
+      "ScrapeTimestamp": "2026-12-28 19:16:07"
     },
     {
       "RecordKey": "TL-DEPARTED24H-MEBR024-ST241S-ST243N",
@@ -80,7 +80,7 @@
       "ETD": "",
       "OpenStack": "",
       "ClosingTime": "",
-      "ScrapeTimestamp": "2026-12-28 16:45:08"
+      "ScrapeTimestamp": "2026-12-28 19:16:07"
     },
     {
       "RecordKey": "TL-DEPARTED24H-EVLY009-S096-N096",
@@ -100,27 +100,7 @@
       "ETD": "",
       "OpenStack": "",
       "ClosingTime": "",
-      "ScrapeTimestamp": "2026-12-28 16:45:08"
-    },
-    {
-      "RecordKey": "TL-DEPARTED24H-MMS1004-261025S-261025N",
-      "SourceWebsite": "Teluk Lamong",
-      "Terminal": "TPK Teluk Lamong",
-      "VesselStatus": "Departed 24H",
-      "VesselName": "MMSS 2711",
-      "VesselCode": "MMS1004",
-      "VoyageIn": "261025 S",
-      "VoyageOut": "261025 N",
-      "Service": "PUL-PKU",
-      "TradeType": "DOMESTIC",
-      "ShippingLine": "PT. PULAU LAUT LINE",
-      "ATB": "24/12/2026 12:42",
-      "ATD": "27/12/2026 19:14",
-      "ETB": "",
-      "ETD": "",
-      "OpenStack": "",
-      "ClosingTime": "",
-      "ScrapeTimestamp": "2026-12-28 16:45:08"
+      "ScrapeTimestamp": "2026-12-28 19:16:07"
     },
     {
       "RecordKey": "TL-VESSELALONGSIDE-ALTI010-VI518RTN-VI519",
@@ -140,7 +120,7 @@
       "ETD": "28/12/2026 21:00",
       "OpenStack": "",
       "ClosingTime": "",
-      "ScrapeTimestamp": "2026-12-28 16:45:08"
+      "ScrapeTimestamp": "2026-12-28 19:16:07"
     },
     {
       "RecordKey": "TL-VESSELALONGSIDE-IZMA108-7126-7126",
@@ -160,7 +140,7 @@
       "ETD": "29/12/2026 13:00",
       "OpenStack": "",
       "ClosingTime": "",
-      "ScrapeTimestamp": "2026-12-28 16:45:08"
+      "ScrapeTimestamp": "2026-12-28 19:16:07"
     },
     {
       "RecordKey": "TL-VESSELALONGSIDE-MECA064-AB103W-AB104E",
@@ -180,7 +160,7 @@
       "ETD": "29/12/2026 00:00",
       "OpenStack": "",
       "ClosingTime": "",
-      "ScrapeTimestamp": "2026-12-28 16:45:08"
+      "ScrapeTimestamp": "2026-12-28 19:16:07"
     },
     {
       "RecordKey": "TL-VESSELALONGSIDE-INUM001-E079-W080",
@@ -200,7 +180,7 @@
       "ETD": "28/12/2026 22:00",
       "OpenStack": "",
       "ClosingTime": "",
-      "ScrapeTimestamp": "2026-12-28 16:45:08"
+      "ScrapeTimestamp": "2026-12-28 19:16:07"
     },
     {
       "RecordKey": "TL-VESSELALONGSIDE-MEAI032-SD145W-SD146E",
@@ -220,7 +200,7 @@
       "ETD": "29/12/2026 05:00",
       "OpenStack": "",
       "ClosingTime": "",
-      "ScrapeTimestamp": "2026-12-28 16:45:08"
+      "ScrapeTimestamp": "2026-12-28 19:16:07"
     },
     {
       "RecordKey": "TL-VESSELSCHEDULE-DIMA015-3426-3426",
@@ -240,7 +220,7 @@
       "ETD": "29/12/2026 22:00",
       "OpenStack": "24/12/2026 16:00",
       "ClosingTime": "",
-      "ScrapeTimestamp": "2026-12-28 16:45:08"
+      "ScrapeTimestamp": "2026-12-28 19:16:07"
     },
     {
       "RecordKey": "TL-VESSELSCHEDULE-MAON006-0006S-0006N",
@@ -260,7 +240,7 @@
       "ETD": "29/12/2026 23:00",
       "OpenStack": "21/12/2026 18:00",
       "ClosingTime": "",
-      "ScrapeTimestamp": "2026-12-28 16:45:08"
+      "ScrapeTimestamp": "2026-12-28 19:16:07"
     },
     {
       "RecordKey": "TL-VESSELSCHEDULE-WANT008-2650S-2650N",
@@ -280,7 +260,7 @@
       "ETD": "29/12/2026 22:00",
       "OpenStack": "20/12/2026 14:00",
       "ClosingTime": "",
-      "ScrapeTimestamp": "2026-12-28 16:45:08"
+      "ScrapeTimestamp": "2026-12-28 19:16:07"
     },
     {
       "RecordKey": "TL-VESSELSCHEDULE-TAMN018-441-442",
@@ -300,7 +280,7 @@
       "ETD": "30/12/2026 13:00",
       "OpenStack": "23/12/2026 07:00",
       "ClosingTime": "",
-      "ScrapeTimestamp": "2026-12-28 16:45:08"
+      "ScrapeTimestamp": "2026-12-28 19:16:07"
     },
     {
       "RecordKey": "TL-VESSELSCHEDULE-MELO066-SB237S-SB238N",
@@ -320,7 +300,7 @@
       "ETD": "31/12/2026 07:00",
       "OpenStack": "25/12/2026 04:00",
       "ClosingTime": "",
-      "ScrapeTimestamp": "2026-12-28 16:45:08"
+      "ScrapeTimestamp": "2026-12-28 19:16:07"
     },
     {
       "RecordKey": "TL-VESSELSCHEDULE-TIIN021-2611S-2611N",
@@ -340,7 +320,7 @@
       "ETD": "30/12/2026 21:00",
       "OpenStack": "22/12/2026 01:00",
       "ClosingTime": "",
-      "ScrapeTimestamp": "2026-12-28 16:45:08"
+      "ScrapeTimestamp": "2026-12-28 19:16:07"
     },
     {
       "RecordKey": "TL-VESSELSCHEDULE-PEIT156-37-263826",
@@ -360,7 +340,7 @@
       "ETD": "31/12/2026 01:00",
       "OpenStack": "25/12/2026 15:00",
       "ClosingTime": "",
-      "ScrapeTimestamp": "2026-12-28 16:45:08"
+      "ScrapeTimestamp": "2026-12-28 19:16:07"
     },
     {
       "RecordKey": "TL-VESSELSCHEDULE-MELA186-7926-7926",
@@ -380,7 +360,7 @@
       "ETD": "31/12/2026 08:00",
       "OpenStack": "26/12/2026 16:00",
       "ClosingTime": "",
-      "ScrapeTimestamp": "2026-12-28 16:45:08"
+      "ScrapeTimestamp": "2026-12-28 19:16:07"
     },
     {
       "RecordKey": "TL-VESSELSCHEDULE-MCAN001-GI098E-GI098E",
@@ -400,7 +380,7 @@
       "ETD": "31/12/2026 12:00",
       "OpenStack": "25/12/2026 12:00",
       "ClosingTime": "",
-      "ScrapeTimestamp": "2026-12-28 16:45:08"
+      "ScrapeTimestamp": "2026-12-28 19:16:07"
     },
     {
       "RecordKey": "TL-VESSELSCHEDULE-BAKU031-32-263326",
@@ -420,7 +400,7 @@
       "ETD": "31/12/2026 13:00",
       "OpenStack": "21/12/2026 16:00",
       "ClosingTime": "",
-      "ScrapeTimestamp": "2026-12-28 16:45:08"
+      "ScrapeTimestamp": "2026-12-28 19:16:07"
     },
     {
       "RecordKey": "TL-VESSELSCHEDULE-HUD7003-014E-015W",
@@ -440,7 +420,7 @@
       "ETD": "01/01/2027 00:00",
       "OpenStack": "26/12/2026 00:00",
       "ClosingTime": "",
-      "ScrapeTimestamp": "2026-12-28 16:45:08"
+      "ScrapeTimestamp": "2026-12-28 19:16:07"
     },
     {
       "RecordKey": "TL-VESSELSCHEDULE-PERI189-31-263226",
@@ -460,47 +440,7 @@
       "ETD": "01/01/2027 04:00",
       "OpenStack": "23/12/2026 22:00",
       "ClosingTime": "",
-      "ScrapeTimestamp": "2026-12-28 16:45:08"
-    },
-    {
-      "RecordKey": "TL-VESSELSCHEDULE-AYMA172-0127-0127",
-      "SourceWebsite": "Teluk Lamong",
-      "Terminal": "TPK Teluk Lamong",
-      "VesselStatus": "Vessel Schedule",
-      "VesselName": "AYER MAS",
-      "VesselCode": "AYMA172",
-      "VoyageIn": "0127",
-      "VoyageOut": "0127",
-      "Service": "TEMAS-SLW",
-      "TradeType": "DOMESTIC",
-      "ShippingLine": "PT. TEMAS SHIPPING",
-      "ATB": "",
-      "ATD": "",
-      "ETB": "31/12/2026 16:00",
-      "ETD": "01/01/2027 18:00",
-      "OpenStack": "27/12/2026 16:00",
-      "ClosingTime": "",
-      "ScrapeTimestamp": "2026-12-28 16:45:08"
-    },
-    {
-      "RecordKey": "TL-VESSELSCHEDULE-ERJU010-016S-016N",
-      "SourceWebsite": "Teluk Lamong",
-      "Terminal": "TPK Teluk Lamong",
-      "VesselStatus": "Vessel Schedule",
-      "VesselName": "ERASMUS JUSTICE",
-      "VesselCode": "ERJU010",
-      "VoyageIn": "016S",
-      "VoyageOut": "016N",
-      "Service": "CSE",
-      "TradeType": "INTERNATIONAL",
-      "ShippingLine": "COSCO SHIPPING LINES",
-      "ATB": "",
-      "ATD": "",
-      "ETB": "31/12/2026 16:00",
-      "ETD": "01/01/2027 02:30",
-      "OpenStack": "26/12/2026 16:00",
-      "ClosingTime": "",
-      "ScrapeTimestamp": "2026-12-28 16:45:08"
+      "ScrapeTimestamp": "2026-12-28 19:16:07"
     },
     {
       "RecordKey": "TL-VESSELSCHEDULE-DAUS001-0127-0127",
@@ -520,7 +460,47 @@
       "ETD": "01/01/2027 17:00",
       "OpenStack": "27/12/2026 18:00",
       "ClosingTime": "",
-      "ScrapeTimestamp": "2026-12-28 16:45:08"
+      "ScrapeTimestamp": "2026-12-28 19:16:07"
+    },
+    {
+      "RecordKey": "TL-VESSELSCHEDULE-AYMA172-0127-0127",
+      "SourceWebsite": "Teluk Lamong",
+      "Terminal": "TPK Teluk Lamong",
+      "VesselStatus": "Vessel Schedule",
+      "VesselName": "AYER MAS",
+      "VesselCode": "AYMA172",
+      "VoyageIn": "0127",
+      "VoyageOut": "0127",
+      "Service": "TEMAS-SLW",
+      "TradeType": "DOMESTIC",
+      "ShippingLine": "PT. TEMAS SHIPPING",
+      "ATB": "",
+      "ATD": "",
+      "ETB": "31/12/2026 16:00",
+      "ETD": "01/01/2027 18:00",
+      "OpenStack": "27/12/2026 16:00",
+      "ClosingTime": "",
+      "ScrapeTimestamp": "2026-12-28 19:16:07"
+    },
+    {
+      "RecordKey": "TL-VESSELSCHEDULE-ERJU010-016S-016N",
+      "SourceWebsite": "Teluk Lamong",
+      "Terminal": "TPK Teluk Lamong",
+      "VesselStatus": "Vessel Schedule",
+      "VesselName": "ERASMUS JUSTICE",
+      "VesselCode": "ERJU010",
+      "VoyageIn": "016S",
+      "VoyageOut": "016N",
+      "Service": "CSE",
+      "TradeType": "INTERNATIONAL",
+      "ShippingLine": "COSCO SHIPPING LINES",
+      "ATB": "",
+      "ATD": "",
+      "ETB": "31/12/2026 16:00",
+      "ETD": "01/01/2027 02:30",
+      "OpenStack": "26/12/2026 16:00",
+      "ClosingTime": "",
+      "ScrapeTimestamp": "2026-12-28 19:16:07"
     },
     {
       "RecordKey": "TL-VESSELSCHEDULE-TADI067-455-456",
@@ -540,7 +520,7 @@
       "ETD": "01/01/2027 19:00",
       "OpenStack": "28/12/2026 15:00",
       "ClosingTime": "",
-      "ScrapeTimestamp": "2026-12-28 16:45:08"
+      "ScrapeTimestamp": "2026-12-28 19:16:07"
     },
     {
       "RecordKey": "TL-VESSELSCHEDULE-IFMA108-0127-0127",
@@ -560,7 +540,7 @@
       "ETD": "02/01/2027 22:00",
       "OpenStack": "28/12/2026 22:00",
       "ClosingTime": "",
-      "ScrapeTimestamp": "2026-12-28 16:45:08"
+      "ScrapeTimestamp": "2026-12-28 19:16:07"
     },
     {
       "RecordKey": "TL-VESSELSCHEDULE-LAOA077-7526-7526",
@@ -580,7 +560,7 @@
       "ETD": "02/01/2027 19:00",
       "OpenStack": "25/12/2026 20:00",
       "ClosingTime": "",
-      "ScrapeTimestamp": "2026-12-28 16:45:08"
+      "ScrapeTimestamp": "2026-12-28 19:16:07"
     },
     {
       "RecordKey": "TL-VESSELSCHEDULE-MEAP007-JB504S-JB504S",
@@ -600,7 +580,7 @@
       "ETD": "03/01/2027 06:30",
       "OpenStack": "28/12/2026 15:00",
       "ClosingTime": "",
-      "ScrapeTimestamp": "2026-12-28 16:45:08"
+      "ScrapeTimestamp": "2026-12-28 19:16:07"
     },
     {
       "RecordKey": "TL-VESSELSCHEDULE-MELE072-18-18",
@@ -620,7 +600,27 @@
       "ETD": "03/01/2027 07:30",
       "OpenStack": "28/12/2026 18:00",
       "ClosingTime": "",
-      "ScrapeTimestamp": "2026-12-28 16:45:08"
+      "ScrapeTimestamp": "2026-12-28 19:16:07"
+    },
+    {
+      "RecordKey": "TL-VESSELSCHEDULE-LINA004-2612N-26S12N",
+      "SourceWebsite": "Teluk Lamong",
+      "Terminal": "TPK Teluk Lamong",
+      "VesselStatus": "Vessel Schedule",
+      "VesselName": "LIANA LXXIX",
+      "VesselCode": "LINA004",
+      "VoyageIn": "2612N",
+      "VoyageOut": "26S12N",
+      "Service": "CMB",
+      "TradeType": "DOMESTIC",
+      "ShippingLine": "CAHAYA MITRA BENUA",
+      "ATB": "",
+      "ATD": "",
+      "ETB": "02/01/2027 18:35",
+      "ETD": "03/01/2027 03:00",
+      "OpenStack": "28/12/2026 18:35",
+      "ClosingTime": "",
+      "ScrapeTimestamp": "2026-12-28 19:16:07"
     },
     {
       "RecordKey": "TL-VESSELSCHEDULE-HIJE027-01-270127",
@@ -640,7 +640,7 @@
       "ETD": "03/01/2027 16:30",
       "OpenStack": "28/12/2026 20:00",
       "ClosingTime": "",
-      "ScrapeTimestamp": "2026-12-28 16:45:08"
+      "ScrapeTimestamp": "2026-12-28 19:16:07"
     },
     {
       "RecordKey": "TL-VESSELSCHEDULE-PEAN176-01-270127",
@@ -660,7 +660,7 @@
       "ETD": "03/01/2027 22:00",
       "OpenStack": "29/12/2026 00:00",
       "ClosingTime": "",
-      "ScrapeTimestamp": "2026-12-28 16:45:08"
+      "ScrapeTimestamp": "2026-12-28 19:16:07"
     },
     {
       "RecordKey": "TL-VESSELSCHEDULE-HOVO016-2611S-2611N",
@@ -680,7 +680,27 @@
       "ETD": "05/01/2027 15:30",
       "OpenStack": "29/12/2026 18:00",
       "ClosingTime": "",
-      "ScrapeTimestamp": "2026-12-28 16:45:08"
+      "ScrapeTimestamp": "2026-12-28 19:16:07"
+    },
+    {
+      "RecordKey": "TPS-VESSELALONGSIDE-GSLMAMITSA-024S-024N",
+      "SourceWebsite": "TPS Surabaya",
+      "Terminal": "Terminal Petikemas Surabaya",
+      "VesselStatus": "Vessel Alongside",
+      "VesselName": "GSL MAMITSA",
+      "VesselCode": "I3",
+      "VoyageIn": "024S",
+      "VoyageOut": "024N",
+      "Service": "",
+      "TradeType": "INTERNATIONAL",
+      "ShippingLine": "",
+      "ATB": "28/12/2026 18:05",
+      "ATD": "",
+      "ETB": "",
+      "ETD": "29/12/2026 14:00",
+      "OpenStack": "",
+      "ClosingTime": "",
+      "ScrapeTimestamp": "2026-12-28 19:16:08"
     },
     {
       "RecordKey": "TPS-VESSELALONGSIDE-SINARSUNDA-254S-254N",
@@ -700,7 +720,7 @@
       "ETD": "29/12/2026 05:00",
       "OpenStack": "",
       "ClosingTime": "",
-      "ScrapeTimestamp": "2026-12-28 16:45:10"
+      "ScrapeTimestamp": "2026-12-28 19:16:08"
     },
     {
       "RecordKey": "TPS-VESSELALONGSIDE-HONGTAI656-651S-651S",
@@ -720,7 +740,7 @@
       "ETD": "28/12/2026 20:00",
       "OpenStack": "",
       "ClosingTime": "",
-      "ScrapeTimestamp": "2026-12-28 16:45:10"
+      "ScrapeTimestamp": "2026-12-28 19:16:08"
     },
     {
       "RecordKey": "TPS-VESSELSCHEDULE-APLPUSAN-CS2120S-CS2130N",
@@ -740,27 +760,7 @@
       "ETD": "29/12/2026 19:00",
       "OpenStack": "23/12/2026 00:00",
       "ClosingTime": "27/12/2026 18:00",
-      "ScrapeTimestamp": "2026-12-28 16:45:10"
-    },
-    {
-      "RecordKey": "TPS-VESSELSCHEDULE-GSLMAMITSA-024S-024N",
-      "SourceWebsite": "TPS Surabaya",
-      "Terminal": "Terminal Petikemas Surabaya",
-      "VesselStatus": "Vessel Schedule",
-      "VesselName": "GSL MAMITSA",
-      "VesselCode": "",
-      "VoyageIn": "024S",
-      "VoyageOut": "024N",
-      "Service": "",
-      "TradeType": "INTERNATIONAL",
-      "ShippingLine": "",
-      "ATB": "",
-      "ATD": "",
-      "ETB": "28/12/2026 17:00",
-      "ETD": "29/12/2026 14:00",
-      "OpenStack": "23/12/2026 04:00",
-      "ClosingTime": "27/12/2026 22:00",
-      "ScrapeTimestamp": "2026-12-28 16:45:10"
+      "ScrapeTimestamp": "2026-12-28 19:16:08"
     },
     {
       "RecordKey": "TPS-VESSELSCHEDULE-TSNAGOYA-2635S-2635N",
@@ -780,7 +780,7 @@
       "ETD": "29/12/2026 14:00",
       "OpenStack": "23/12/2026 10:00",
       "ClosingTime": "28/12/2026 04:00",
-      "ScrapeTimestamp": "2026-12-28 16:45:10"
+      "ScrapeTimestamp": "2026-12-28 19:16:08"
     },
     {
       "RecordKey": "TPS-VESSELSCHEDULE-CMACGMSAINTEANNE-KCS080S-KCS090N",
@@ -800,7 +800,7 @@
       "ETD": "30/01/2027 14:00",
       "OpenStack": "21/12/2026 18:00",
       "ClosingTime": "26/12/2026 12:00",
-      "ScrapeTimestamp": "2026-12-28 16:45:10"
+      "ScrapeTimestamp": "2026-12-28 19:16:08"
     },
     {
       "RecordKey": "TPS-VESSELSCHEDULE-HONGTAI656-652N-652N",
@@ -820,7 +820,7 @@
       "ETD": "31/12/2026 07:30",
       "OpenStack": "24/12/2026 23:00",
       "ClosingTime": "29/12/2026 17:00",
-      "ScrapeTimestamp": "2026-12-28 16:45:10"
+      "ScrapeTimestamp": "2026-12-28 19:16:08"
     },
     {
       "RecordKey": "TPS-VESSELSCHEDULE-MSCSPARKLEIII-HF650A-HF652R",
@@ -840,7 +840,7 @@
       "ETD": "31/12/2026 06:30",
       "OpenStack": "25/12/2026 00:00",
       "ClosingTime": "29/12/2026 18:00",
-      "ScrapeTimestamp": "2026-12-28 16:45:10"
+      "ScrapeTimestamp": "2026-12-28 19:16:08"
     },
     {
       "RecordKey": "TPS-VESSELSCHEDULE-EVERBEFIT-1219-083B-1219-083B",
@@ -860,7 +860,7 @@
       "ETD": "31/12/2026 23:30",
       "OpenStack": "25/12/2026 16:00",
       "ClosingTime": "30/12/2026 10:00",
-      "ScrapeTimestamp": "2026-12-28 16:45:10"
+      "ScrapeTimestamp": "2026-12-28 19:16:08"
     },
     {
       "RecordKey": "TPS-VESSELSCHEDULE-SIMAGSHANGHAI-2702S-2702S",
@@ -880,7 +880,7 @@
       "ETD": "31/12/2026 12:30",
       "OpenStack": "26/12/2026 01:00",
       "ClosingTime": "30/12/2026 19:00",
-      "ScrapeTimestamp": "2026-12-28 16:45:10"
+      "ScrapeTimestamp": "2026-12-28 19:16:08"
     },
     {
       "RecordKey": "TPS-VESSELSCHEDULE-ESTREASURE-652S-652S",
@@ -900,7 +900,7 @@
       "ETD": "31/12/2026 19:30",
       "OpenStack": "26/12/2026 18:00",
       "ClosingTime": "31/12/2026 12:00",
-      "ScrapeTimestamp": "2026-12-28 16:45:10"
+      "ScrapeTimestamp": "2026-12-28 19:16:08"
     },
     {
       "RecordKey": "TPS-VESSELSCHEDULE-EVERCANDID-0568-094S-0568-094N",
@@ -920,7 +920,7 @@
       "ETD": "01/01/2027 17:30",
       "OpenStack": "26/12/2026 22:00",
       "ClosingTime": "31/12/2026 16:00",
-      "ScrapeTimestamp": "2026-12-28 16:45:10"
+      "ScrapeTimestamp": "2026-12-28 19:16:08"
     },
     {
       "RecordKey": "TPS-VESSELSCHEDULE-WHUTTHIBHUM-2649S-2649N",
@@ -940,7 +940,7 @@
       "ETD": "01/01/2027 22:00",
       "OpenStack": "24/12/2026 05:00",
       "ClosingTime": "28/12/2026 23:00",
-      "ScrapeTimestamp": "2026-12-28 16:45:10"
+      "ScrapeTimestamp": "2026-12-28 19:16:08"
     },
     {
       "RecordKey": "TPS-VESSELSCHEDULE-CMACGMPOINTEDUPITON-KCS0D0S-KCS0E0N",
@@ -960,7 +960,7 @@
       "ETD": "03/01/2027 16:30",
       "OpenStack": "27/12/2026 20:00",
       "ClosingTime": "01/01/2027 14:00",
-      "ScrapeTimestamp": "2026-12-28 16:45:10"
+      "ScrapeTimestamp": "2026-12-28 19:16:08"
     },
     {
       "RecordKey": "TPS-VESSELSCHEDULE-EVERBLISS-1224-118A-1224-118A",
@@ -980,7 +980,7 @@
       "ETD": "02/01/2027 20:30",
       "OpenStack": "27/12/2026 20:00",
       "ClosingTime": "01/01/2027 14:00",
-      "ScrapeTimestamp": "2026-12-28 16:45:10"
+      "ScrapeTimestamp": "2026-12-28 19:16:08"
     },
     {
       "RecordKey": "TPS-VESSELSCHEDULE-ASCASPRIA-383S-383N",
@@ -1000,7 +1000,7 @@
       "ETD": "03/01/2027 04:30",
       "OpenStack": "27/12/2026 21:00",
       "ClosingTime": "01/01/2027 15:00",
-      "ScrapeTimestamp": "2026-12-28 16:45:10"
+      "ScrapeTimestamp": "2026-12-28 19:16:08"
     },
     {
       "RecordKey": "TPS-VESSELSCHEDULE-EVEROPTIMA-0508-053S-0508-053N",
@@ -1020,7 +1020,27 @@
       "ETD": "03/01/2027 03:30",
       "OpenStack": "28/12/2026 08:00",
       "ClosingTime": "02/01/2027 02:00",
-      "ScrapeTimestamp": "2026-12-28 16:45:10"
+      "ScrapeTimestamp": "2026-12-28 19:16:08"
+    },
+    {
+      "RecordKey": "TPS-VESSELSCHEDULE-XINYANTAI-277S-277N",
+      "SourceWebsite": "TPS Surabaya",
+      "Terminal": "Terminal Petikemas Surabaya",
+      "VesselStatus": "Vessel Schedule",
+      "VesselName": "XIN YAN TAI",
+      "VesselCode": "",
+      "VoyageIn": "277S",
+      "VoyageOut": "277N",
+      "Service": "",
+      "TradeType": "INTERNATIONAL",
+      "ShippingLine": "",
+      "ATB": "",
+      "ATD": "",
+      "ETB": "02/01/2027 08:00",
+      "ETD": "04/01/2027 00:30",
+      "OpenStack": "28/12/2026 08:00",
+      "ClosingTime": "02/01/2027 02:00",
+      "ScrapeTimestamp": "2026-12-28 19:16:08"
     },
     {
       "RecordKey": "TPS-VESSELSCHEDULE-SINARSULAWESI-108S-108N",
@@ -1040,7 +1060,7 @@
       "ETD": "04/01/2027 06:30",
       "OpenStack": "28/12/2026 12:00",
       "ClosingTime": "02/01/2027 06:00",
-      "ScrapeTimestamp": "2026-12-28 16:45:10"
+      "ScrapeTimestamp": "2026-12-28 19:16:08"
     },
     {
       "RecordKey": "TPS-VESSELSCHEDULE-SEASPANCALICANTO-651S-653N",
@@ -1060,7 +1080,7 @@
       "ETD": "04/01/2027 15:30",
       "OpenStack": "29/12/2026 07:00",
       "ClosingTime": "03/01/2027 01:00",
-      "ScrapeTimestamp": "2026-12-28 16:45:10"
+      "ScrapeTimestamp": "2026-12-28 19:16:08"
     },
     {
       "RecordKey": "TPS-VESSELSCHEDULE-SITCYUNCHENG-2626S-2701N",
@@ -1080,7 +1100,27 @@
       "ETD": "04/01/2027 05:30",
       "OpenStack": "29/12/2026 12:00",
       "ClosingTime": "03/01/2027 06:00",
-      "ScrapeTimestamp": "2026-12-28 16:45:10"
+      "ScrapeTimestamp": "2026-12-28 19:16:08"
+    },
+    {
+      "RecordKey": "TPS-VESSELSCHEDULE-KMTCHAIPHONG-2610S-2610N",
+      "SourceWebsite": "TPS Surabaya",
+      "Terminal": "Terminal Petikemas Surabaya",
+      "VesselStatus": "Vessel Schedule",
+      "VesselName": "KMTC HAIPHONG",
+      "VesselCode": "",
+      "VoyageIn": "2610S",
+      "VoyageOut": "2610N",
+      "Service": "",
+      "TradeType": "INTERNATIONAL",
+      "ShippingLine": "",
+      "ATB": "",
+      "ATD": "",
+      "ETB": "04/01/2027 18:00",
+      "ETD": "05/01/2027 04:30",
+      "OpenStack": "30/12/2026 18:00",
+      "ClosingTime": "04/01/2027 12:00",
+      "ScrapeTimestamp": "2026-12-28 19:16:08"
     },
     {
       "RecordKey": "TPS-DEPARTED-WEBACCESSTPSWELCOMETOWEBACCESSWITHGREATSERVICESUSERNAMEPASSWORDFORGOTPASSWORDSIGNINSIGNUPENTERYOURDETAILSTOCREATEYOURACCOUNTFORGOTPASSWORDENTERYOURUSERNAMETORESETYOURPASSWORDSENDLINKCANCELREGISTRATIONCHARGESIMULATIONINSPECTIONSMONITORINGFAQCONTACTUSPROCESSFLOWWEBACCESSBRIGHTCOSMOS-281220261514",
@@ -1100,7 +1140,7 @@
       "ETD": "",
       "OpenStack": "",
       "ClosingTime": "",
-      "ScrapeTimestamp": "2026-12-28 16:45:10"
+      "ScrapeTimestamp": "2026-12-28 19:16:08"
     },
     {
       "RecordKey": "TPS-DEPARTED-NIKEN-281220260904",
@@ -1120,27 +1160,7 @@
       "ETD": "",
       "OpenStack": "",
       "ClosingTime": "",
-      "ScrapeTimestamp": "2026-12-28 16:45:10"
-    },
-    {
-      "RecordKey": "TPS-DEPARTED-WANHAI375-271220261820",
-      "SourceWebsite": "TPS Surabaya",
-      "Terminal": "Terminal Petikemas Surabaya",
-      "VesselStatus": "Departed 24H",
-      "VesselName": "WAN HAI 375",
-      "VesselCode": "",
-      "VoyageIn": "",
-      "VoyageOut": "",
-      "Service": "",
-      "TradeType": "INTERNATIONAL",
-      "ShippingLine": "",
-      "ATB": "27/12/2026 04:45",
-      "ATD": "27/12/2026 18:20",
-      "ETB": "",
-      "ETD": "",
-      "OpenStack": "",
-      "ClosingTime": "",
-      "ScrapeTimestamp": "2026-12-28 16:45:10"
+      "ScrapeTimestamp": "2026-12-28 19:16:08"
     }
   ]
 }
